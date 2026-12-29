@@ -1,4 +1,4 @@
--- https://leetcode.com/problems/average-time-of-process-per-machine/description
+-- https://leetcode.com/problems/average-time-of-process-per-machine
 
 WITH processes AS (
     SELECT machine_id, process_id, MAX(timestamp) - MIN(timestamp) as process_time
